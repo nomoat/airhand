@@ -5,7 +5,7 @@
 AirHand started in a fork of [droidrun/mobilerun](https://github.com/droidrun/mobilerun).
 It takes the observe → act → observe approach and builds a native Android client
 around a cloud-hosted agent. This repository contains that standalone Kotlin app.
-Upstream attribution and the MIT license are retained.
+AirHand retains the upstream [Mobilerun MIT notice](app/src/main/assets/licenses/LICENSE-MIT.txt).
 
 Tell AirHand what you want to do. The cloud agent plans the steps, and the phone
 opens apps, reads the screen, taps, swipes, and types. A floating control shows
@@ -24,7 +24,7 @@ what is happening and keeps **Stop** within reach.
 - **Screen stays on during tasks.** The floating control keeps the screen bright
   while another app is open. Stop or finish the task to restore normal screen timeout.
 - **Bring your own key.** The current backend is the Rebyte Agents API.
-- **Open source.** Inspect and change the Android executor and cloud integration.
+- **Source available.** Inspect and change the Android executor and cloud integration.
 - **English interface.** Type your task and select **Start task**. Use the × button
   in the input field to clear it for a new task.
 
@@ -306,7 +306,8 @@ private screen content from logs before sharing them.
 
 ## License and origin
 
-MIT; see [LICENSE](LICENSE). Development began in the `rebyte` branch of
+Original AirHand code uses [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+Development began in the `rebyte` branch of
 [droidrun/mobilerun](https://github.com/droidrun/mobilerun) at commit
 `301856138c6edeb2ae692bfab85b279ace520e59`. This standalone Kotlin implementation
 does not embed the Python/ADB driver or copy the Portal overlay implementation.

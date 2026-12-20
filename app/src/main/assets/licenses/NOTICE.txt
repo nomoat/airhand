@@ -2,7 +2,8 @@ AirHand for Android
 
 Developed in a fork of droidrun/mobilerun.
 Upstream Mobilerun: Copyright (c) 2025 Niels Schmidt, MIT License.
-The upstream MIT license and copyright notice are included in LICENSE.
+The original AirHand code uses MITNC-1.0. See LICENSE-MITNC-1.0.txt.
+The upstream Mobilerun terms are in LICENSE-MIT.txt.
 
 This distribution also uses:
 - Kotlin and the Kotlin standard library — JetBrains contributors.
